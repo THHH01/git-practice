@@ -1,2 +1,1 @@
-# Git Practice
-Gioi thieu: Toi la Nguyen Thai Hoc, MSSV 222756
+Day la README tu nhanh conflict-demo
